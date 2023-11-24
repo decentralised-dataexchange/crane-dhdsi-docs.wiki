@@ -6,7 +6,7 @@
   </tr>
 </table>
 
-## CRANE-Pre-Commercial Procurement
+## CRANE-Pre-Commercial Procurement Project - Decentralised Health Dataspace Infrastructure (dHDSI)
 * [CRANE-PCP dHDSI Challenges]()
 * Decentralised Health Dataspace Infrastructure
   * Reference application: Healfy App for COPD self-management
