@@ -6,8 +6,8 @@
   </tr>
 </table>
 
-## CRANE-Pre-Commercial Procurement Project - Decentralised Health Dataspace Infrastructure (dHDSI)
-* [CRANE-PCP dHDSI Challenges]()
+## CRANE-PCP: Decentralised Health Dataspace Infrastructure (dHDSI)
+* [CRANE-PCP dHDSI Challenges](https://github.com/decentralised-dataexchange/crane-dhdsi-docs/blob/main/CRANE-ChallengeBrief-(Phase-2).pdf)
 * Decentralised Health Dataspace Infrastructure
   * Reference application: Healfy App for COPD self-management
   * Data Marketplace or the Dataspace Portal (Primary use) and Virtual Data Lake (Metadata for secondary use)
