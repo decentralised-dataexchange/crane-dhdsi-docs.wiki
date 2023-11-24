@@ -2,7 +2,7 @@
   <tr>
     <!-- Adjust the width here as needed -->
     <td width="20%"><img src="https://github.com/decentralised-dataexchange/crane-dhdsi-docs/assets/455274/f1de7ce9-cb7a-4955-8469-7f19f5d8892b" alt="CRANE-dHDSI Logo" style="width:100%;"/></td>
-    <td width="80%">This contains all relevant CRANE - Decentralised Health Dataspace Infrastructure (dHDSI) project information. The project is part of a CRANE PCP to deliver the CRANE vision executed by Swedish companies, Nordic Health Innovation, iGrant.io and Redpill Linpro.</td>
+    <td width="80%">This page provides essential information about the CRANE - Decentralised Health Dataspace Infrastructure (dHDSI) project, executed by Swedish companies Nordic Health Innovation, iGrant.io, and Redpill Linpro as part of the CRANE PCP initiative.</td>
   </tr>
 </table>
 
