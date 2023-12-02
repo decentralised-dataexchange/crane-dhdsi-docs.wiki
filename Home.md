@@ -15,7 +15,7 @@
   * Domain-Specific Services (Nordic Health Initiative Platform)
   * Data Intermediation Service Provider (iGrant.io)
   * Trust Anchor (NordXDataspace) 
-* [Example App (Data4Diabetes)](https://github.com/decentralised-dataexchange/data4diabetes-app)
+* [Example App (Data4Diabetes) for developers to use wallet and digital rights management SDKs](https://github.com/decentralised-dataexchange/data4diabetes-app)
 
 ## Reference Links
 * [CRANE PCP](https://crane-pcp.eu/pcp-2/)
