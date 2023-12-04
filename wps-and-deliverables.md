@@ -16,15 +16,15 @@ Integration as per specification. Internal hackathon integrating data intermedia
 
 **DELIVERABLE**: The CRANE version of the Healfy App (dAPP) is integrated with the iGrant.io SDK, and the Wallet functions are implemented for 3 use cases.
 
-## T2.2.1 Mini-DPIA, DA configurations for Data Source and Data Using Service Onboarding (x organisations)
+## T2.2.1 Mini-DPIA, DA configurations for DS and DUS Onboarding
 
 Data Protection Impact Assessment performed. The results have been converted to machine-readable data agreements.
 
-**DELIVERABLE**: DPIA results outlining the purposes of data processing, legal basis, etc, for the Healfy App.
+**DELIVERABLE**: DPIA results outline the purposes of data processing, legal basis, etc., for the Healfy App.
 
 ## T2.2.2 UI for CRANE
 
-Design has been done; see chapter 4.0 Use case, and implemented in the first version of dAPP.
+Design has been done; see Chapter 4.0 Use case, and implemented in the first version of dAPP.
 
 **DELIVERABLE**: Prototypes in Figma for the three applications. The first version of the new design was implemented in the Healfy App for citizens.
 
