@@ -12,7 +12,7 @@
   * Reference application with MyHealthEnabler services: Healfy App for COPD self-management
   * [Developer APIs and Services](https://developer.nxd.foundation/)
   * [Data Marketplace or the Virtual Data Lake](http://dataspace.nxd.foundation)
-  * Domain-Specific Services (Nordic Health Initiative Platform)
+  * [Domain-Specific Services (Nordic Health Initiative Platform)](https://developer.nxd.foundation/domain)
   * [Data Intermediation Service Provider (iGrant.io)](https://demo-business.igrant.io/)
   * [Trust Anchor (NordXDataspace Ledger)](https://indy.nxd.foundation/) 
 * [Example App (Data4Diabetes) for developers to use wallet and digital rights management SDKs](https://github.com/decentralised-dataexchange/data4diabetes-app)
