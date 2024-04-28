@@ -38,13 +38,22 @@ T2.4 Domain-specific service (Insight service)*
 
 Making services accessible for the different use cases/actors in the CRANE environment.
 
-**DELIVERABLE**: Technical design created together with functional descriptions that detail the requirements.
+**DELIVERABLE**: Technical design created with functional descriptions detailing the requirements.
 
 ## T2.5 Early prototyping of Data Marketplace (Wireframing)
 
 An earlier iteration is available and is being formulated to align with the business model discussion. 
 
-**DELIVERABLE**: Wireframe
+**DELIVERABLE**: Wireframe (Clickable demo)
+
+NOTE: The dHDSI team has built and deployed an MVP integrated with the data intermediation service provider. The deployed version of the full stack can be accessed [here](https://github.com/decentralised-dataexchange/crane-dhdsi-docs/wiki#crane-pcp-decentralised-health-dataspace-infrastructure-dhdsi). The full stack is deployed as below:
+
+  * Reference application with MyHealthEnabler services: Healfy App for COPD self-management
+  * [Developer APIs and Services](https://developer.nxd.foundation/)
+  * [Data Marketplace or the Virtual Data Lake](http://dataspace.nxd.foundation)
+  * Domain-Specific Services (Nordic Health Initiative Platform)
+  * [Data Intermediation Service Provider (iGrant.io)](https://demo-business.igrant.io/)
+  * [Trust Anchor (NordXDataspace Ledger)](https://indy.nxd.foundation/) 
 
 ## T2.6 Prototype v1 end-to-end testing
 
@@ -54,7 +63,7 @@ DELIVERABLE: Test protocol
 
 ## T2.7 User group provisioning
 
-Preparations for user testing: large-scale quantitative user testing combined with small-scale qualitative user testing to ensure an experience that is useful, accessible, and desired. Preparations include creating a roadmap for user testing, drafting a test protocol, creating a detailed list of requirements for recruiting relevant test participants and choosing a digital tool to perform the testing.
+Preparations for user testing: Large-scale quantitative user testing combined with small-scale qualitative user testing to ensure a useful, accessible, and desired user experience. Preparations include creating a roadmap for user testing, drafting a test protocol, creating a detailed list of requirements for recruiting relevant test participants, and choosing a digital tool to perform the testing.
 
 **DELIVERABLE**: Roadmap for testing
 
