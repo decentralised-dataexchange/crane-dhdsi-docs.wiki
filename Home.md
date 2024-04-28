@@ -11,7 +11,7 @@
 * Decentralised Health Dataspace Infrastructure
   * Reference application with MyHealthEnabler services: Healfy App for COPD self-management
   * [Developer APIs and Services](https://developer.nxd.foundation/)
-  * [Data Marketplace or the Virtual Data Lake](http://demo-dataspace.nxd.foundation)
+  * [Data Marketplace or the Virtual Data Lake](http://dataspace.nxd.foundation)
   * Domain-Specific Services (Nordic Health Initiative Platform)
   * [Data Intermediation Service Provider (iGrant.io)](https://demo-business.igrant.io/)
   * [Trust Anchor (NordXDataspace Ledger)](https://indy.nxd.foundation/) 
