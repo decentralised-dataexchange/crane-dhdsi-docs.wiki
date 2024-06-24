@@ -7,15 +7,18 @@
 </table>
 
 ## CRANE-PCP: Decentralised Health Dataspace Infrastructure (dHDSI)
+
 * [CRANE-PCP dHDSI Challenges](https://github.com/decentralised-dataexchange/crane-dhdsi-docs/blob/main/CRANE-ChallengeBrief-(Phase-2).pdf)
-* Decentralised Health Dataspace Infrastructure
-  * Reference application with MyHealthEnabler services: Healfy App for COPD self-management
+* Use the links below to access the dHDSI (Decentralised Health Dataspace Infrastructure) stack deployments
+  * [Reference application with MyHealthEnabler services: Healfy App for COPD self-management](https://docs.google.com/document/d/1yKGKurv1IsHfYSavPCRC4A3PmgSgE6jF9s83IkVlEjQ/edit?usp=sharing)
   * [Developer APIs and Services](https://developer.nxd.foundation/)
-  * [Data Marketplace or the Virtual Data Lake](http://dataspace.nxd.foundation)
+  * [Data Marketplace or the Virtual Data Lake](https://dataspace.nxd.foundation)
   * [Domain-Specific Services (Nordic Health Initiative Platform)](https://developer.nxd.foundation/domain)
   * [Data Intermediation Service Provider (iGrant.io)](https://demo-business.igrant.io/)
   * [Trust Anchor (NordXDataspace Ledger)](https://indy.nxd.foundation/) 
 * [Example App (Data4Diabetes) for developers to use wallet and digital rights management SDKs](https://github.com/decentralised-dataexchange/data4diabetes-app)
+
+**NOTE:** The Healfy App reference application for all end-user and CRANE monitoring team tests can be downloaded [here](https://docs.google.com/document/d/1yKGKurv1IsHfYSavPCRC4A3PmgSgE6jF9s83IkVlEjQ/edit?usp=sharing)
 
 ## Reference Links
 * [CRANE PCP](https://crane-pcp.eu/pcp-2/)
