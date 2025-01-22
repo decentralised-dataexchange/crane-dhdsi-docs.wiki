@@ -14,9 +14,9 @@
   * [Developer APIs and Services](https://developer.nxd.foundation/)
   * [Data Marketplace or the Virtual Data Lake](https://dataspace.nxd.foundation)
   * [Domain-Specific Services (Nordic Health Initiative Platform)](https://developer.nxd.foundation/domain)
-  * [Data Intermediation Service Provider (iGrant.io)](https://demo-business.igrant.io/)
+  * [Data Intermediation Service Provider with Digital Wallets (iGrant.io)](https://demo-business.igrant.io/)
   * [Trust Anchor (NordXDataspace Ledger)](https://indy.nxd.foundation/) 
-* [Example App (Data4Diabetes) for developers to use wallet and digital rights management SDKs](https://github.com/decentralised-dataexchange/data4diabetes-app)
+* [Example App (Data4Diabetes) for developers to use digital wallet and digital rights management SDKs](https://github.com/decentralised-dataexchange/data4diabetes-app)
 
 **NOTE:** The Healfy App reference application for all end-user and CRANE monitoring team tests can be downloaded [here](https://docs.google.com/document/d/1yKGKurv1IsHfYSavPCRC4A3PmgSgE6jF9s83IkVlEjQ/edit?usp=sharing)
 
